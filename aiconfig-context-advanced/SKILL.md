@@ -1209,7 +1209,7 @@ Execution and request context:
 - `aiconfig-online-evals` - Quality by context
 ## References
 
-- [Multi-contexts Documentation](https://docs.launchdarkly.com/home/flags/multi-contexts)
-- [Context Kinds](https://docs.launchdarkly.com/home/flags/context-kinds)
-- [Advanced Targeting](https://docs.launchdarkly.com/home/flags/target)
-- [Python AI SDK](https://docs.launchdarkly.com/sdk/ai/python)
+- [Multi-contexts Documentation](https://launchdarkly.com/docs/home/flags/multi-contexts?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
+- [Context Kinds](https://launchdarkly.com/docs/home/flags/context-kinds?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
+- [Advanced Targeting](https://launchdarkly.com/docs/home/flags/target?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
+- [Python AI SDK](https://launchdarkly.com/docs/sdk/ai/python?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)

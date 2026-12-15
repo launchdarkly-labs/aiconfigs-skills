@@ -658,6 +658,6 @@ After creating and attaching tools:
 - `aiconfig-ai-metrics` - Track tool usage
 ## References
 
-- [LaunchDarkly AI Tools API](https://docs.launchdarkly.com/home/ai-configs/tools)
+- [LaunchDarkly AI Tools API](https://launchdarkly.com/docs/home/agentcontrol/tools?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
 - [Function Calling in AI](https://platform.openai.com/docs/guides/function-calling)
-- [Python AI SDK](https://docs.launchdarkly.com/sdk/ai/python)
+- [Python AI SDK](https://launchdarkly.com/docs/sdk/ai/python?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)

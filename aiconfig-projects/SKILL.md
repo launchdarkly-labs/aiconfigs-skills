@@ -402,5 +402,5 @@ After creating a project:
 
 ## References
 
-- [Projects Documentation](https://docs.launchdarkly.com/home/organize/projects)
+- [Projects Documentation](https://launchdarkly.com/docs/home/account/project?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
 - [Projects API](https://apidocs.launchdarkly.com/tag/Projects/)

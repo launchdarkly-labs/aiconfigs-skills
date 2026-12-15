@@ -552,7 +552,7 @@ After creating an AI Config:
 
 ## References
 
-- [LaunchDarkly AI Configs Documentation](https://docs.launchdarkly.com/home/ai-configs)
-- [AI Configs Quickstart](https://docs.launchdarkly.com/home/ai-configs/quickstart)
-- [AI Config Best Practices Tutorial](https://docs.launchdarkly.com/tutorials/ai-configs-best-practices)
-- [Python AI SDK](https://docs.launchdarkly.com/sdk/ai/python)
+- [LaunchDarkly AI Configs Documentation](https://launchdarkly.com/docs/home/agentcontrol?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
+- [AI Configs Quickstart](https://launchdarkly.com/docs/home/agentcontrol/quickstart?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
+- [AI Config Best Practices Tutorial](https://launchdarkly.com/docs/guides/agentcontrol/best-practices?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
+- [Python AI SDK](https://launchdarkly.com/docs/sdk/ai/python?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)

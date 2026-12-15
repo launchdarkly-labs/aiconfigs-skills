@@ -463,6 +463,6 @@ After managing variations:
 - `aiconfig-tools` - Attach tools to variations
 ## References
 
-- [AI Configs Overview](https://docs.launchdarkly.com/home/ai-configs)
-- [AI Config Best Practices](https://docs.launchdarkly.com/tutorials/ai-configs-best-practices)
-- [Python AI SDK](https://docs.launchdarkly.com/sdk/ai/python)
+- [AI Configs Overview](https://launchdarkly.com/docs/home/agentcontrol?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
+- [AI Config Best Practices](https://launchdarkly.com/docs/guides/agentcontrol/best-practices?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
+- [Python AI SDK](https://launchdarkly.com/docs/sdk/ai/python?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
