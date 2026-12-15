@@ -498,5 +498,5 @@ Custom metrics appear in:
 ## References
 
 - [Metrics API Documentation](https://apidocs.launchdarkly.com/tag/Metrics)
-- [Custom Events Documentation](https://docs.launchdarkly.com/sdk/features/events)
+- [Custom Events Documentation](https://launchdarkly.com/docs/sdk/features/events?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
 - [Python SDK track() Reference](https://launchdarkly-python-sdk.readthedocs.io/)

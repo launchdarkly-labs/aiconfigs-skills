@@ -15,13 +15,13 @@ Use LaunchDarkly AI Configs in your Python application to dynamically control AI
 
 LaunchDarkly provides AI SDKs for multiple languages:
 
-- **Python** (this guide) - [Documentation](https://docs.launchdarkly.com/sdk/ai/python)
-- **Node.js** - [Documentation](https://docs.launchdarkly.com/sdk/ai/node-js)
-- **.NET** - [Documentation](https://docs.launchdarkly.com/sdk/ai/dotnet)
-- **Go** - [Documentation](https://docs.launchdarkly.com/sdk/ai/go)
-- **Ruby** - [Documentation](https://docs.launchdarkly.com/sdk/ai/ruby)
+- **Python** (this guide) - [Documentation](https://launchdarkly.com/docs/sdk/ai/python?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
+- **Node.js** - [Documentation](https://launchdarkly.com/docs/sdk/ai/node-js?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
+- **.NET** - [Documentation](https://launchdarkly.com/docs/sdk/ai/dotnet?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
+- **Go** - [Documentation](https://launchdarkly.com/docs/sdk/ai/go?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
+- **Ruby** - [Documentation](https://launchdarkly.com/docs/sdk/ai/ruby?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
 
-For other languages, check the [SDK documentation](https://docs.launchdarkly.com/sdk).
+For other languages, check the [SDK documentation](https://launchdarkly.com/docs/sdk?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills).
 
 ## Prerequisites
 
@@ -449,7 +449,7 @@ def chat_endpoint():
 
 ## References
 
-- [Python AI SDK Documentation](https://docs.launchdarkly.com/sdk/ai/python)
-- [AI Configs Quickstart](https://docs.launchdarkly.com/home/ai-configs/quickstart)
-- [AI Config Best Practices Tutorial](https://docs.launchdarkly.com/tutorials/ai-configs-best-practices)
-- [SDK Features - AI Configs](https://docs.launchdarkly.com/sdk/features/ai-config)
+- [Python AI SDK Documentation](https://launchdarkly.com/docs/sdk/ai/python?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
+- [AI Configs Quickstart](https://launchdarkly.com/docs/home/agentcontrol/quickstart?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
+- [AI Config Best Practices Tutorial](https://launchdarkly.com/docs/guides/agentcontrol/best-practices?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
+- [SDK Features - AI Configs](https://launchdarkly.com/docs/sdk/features/agentcontrol-config?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)

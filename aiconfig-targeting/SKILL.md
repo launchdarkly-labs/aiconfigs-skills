@@ -625,7 +625,7 @@ After configuring targeting:
 - `aiconfig-custom-metrics` - Track business metrics
 ## References
 
-- [Target with AI Configs](https://docs.launchdarkly.com/home/ai-configs/target)
-- [Targeting Rules](https://docs.launchdarkly.com/home/flags/target-rules)
-- [Context Attributes](https://docs.launchdarkly.com/home/flags/context-attributes)
+- [Target with AI Configs](https://launchdarkly.com/docs/home/agentcontrol/target?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
+- [Targeting Rules](https://launchdarkly.com/docs/home/flags/target-rules?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
+- [Context Attributes](https://launchdarkly.com/docs/home/flags/context-attributes?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
 - [API Documentation](https://apidocs.launchdarkly.com)

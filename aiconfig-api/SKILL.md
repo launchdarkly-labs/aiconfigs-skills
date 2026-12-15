@@ -53,7 +53,7 @@ def get_launchdarkly_api_key():
 
 ## MCP Server vs REST API
 
-The [LaunchDarkly MCP server](https://docs.launchdarkly.com/home/getting-started/launchdarkly-mcp-server) provides basic AI Config operations via natural language in AI clients (Claude, Cursor, etc.).
+The [LaunchDarkly MCP server](https://launchdarkly.com/docs/home/getting-started/mcp?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills) provides basic AI Config operations via natural language in AI clients (Claude, Cursor, etc.).
 
 **MCP tools available:**
 - `list-ai-configs`, `get-ai-config`, `create-ai-config`, `update-ai-config`, `delete-ai-config`
@@ -102,7 +102,7 @@ If you want to use MCP for basic operations, configure it in your AI client:
 
 Replace `your-api-token` with your LaunchDarkly API access token. After configuring, restart your AI client.
 
-For more details, see the [LaunchDarkly MCP Server Documentation](https://docs.launchdarkly.com/home/getting-started/launchdarkly-mcp-server).
+For more details, see the [LaunchDarkly MCP Server Documentation](https://launchdarkly.com/docs/home/getting-started/mcp?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills).
 
 ## Getting an API Access Token
 
@@ -397,6 +397,6 @@ After setting up API access:
 
 - [LaunchDarkly API Documentation](https://apidocs.launchdarkly.com)
 - [AI Configs API Reference](https://apidocs.launchdarkly.com/#tag/AI-Configs)
-- [Authentication Guide](https://docs.launchdarkly.com/home/account/api)
-- [API Best Practices](https://docs.launchdarkly.com/guides/api/best-practices)
+- [Authentication Guide](https://launchdarkly.com/docs/home/account/api?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
+- [API Best Practices](https://launchdarkly.com/docs/guides/api?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
 - [Rate Limiting](https://apidocs.launchdarkly.com#section/Rate-limiting)

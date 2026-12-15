@@ -347,7 +347,7 @@ context = Context.builder(user_id) \
 - `aiconfig-custom-metrics` - Business metrics by segment
 ## References
 
-- [Contexts Documentation](https://docs.launchdarkly.com/home/flags/contexts)
-- [Context Attributes](https://docs.launchdarkly.com/home/flags/context-attributes)
-- [Target with AI Configs](https://docs.launchdarkly.com/home/ai-configs/target)
-- [Python AI SDK](https://docs.launchdarkly.com/sdk/ai/python)
+- [Contexts Documentation](https://launchdarkly.com/docs/home/flags/contexts?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
+- [Context Attributes](https://launchdarkly.com/docs/home/flags/context-attributes?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
+- [Target with AI Configs](https://launchdarkly.com/docs/home/agentcontrol/target?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
+- [Python AI SDK](https://launchdarkly.com/docs/sdk/ai/python?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)

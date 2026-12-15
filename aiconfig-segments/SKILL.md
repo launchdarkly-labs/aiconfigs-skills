@@ -769,6 +769,6 @@ After creating segments:
 - `aiconfig-custom-metrics` - Business metrics by segment
 ## References
 
-- [Segments Documentation](https://docs.launchdarkly.com/home/flags/segments)
+- [Segments Documentation](https://launchdarkly.com/docs/home/flags/segments?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
 - [Segment API Reference](https://apidocs.launchdarkly.com/tag/Segments/)
-- [Targeting with Segments](https://docs.launchdarkly.com/home/flags/segment-targeting)
+- [Targeting with Segments](https://launchdarkly.com/docs/home/flags/segment-targeting?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)

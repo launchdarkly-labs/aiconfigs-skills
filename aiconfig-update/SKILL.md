@@ -333,4 +333,4 @@ success, response = manager.update("test-config", {"description": "Updated via A
 ## References
 
 - [LaunchDarkly API Documentation](https://apidocs.launchdarkly.com)
-- [AI Configs Documentation](https://docs.launchdarkly.com/home/ai-configs)
+- [AI Configs Documentation](https://launchdarkly.com/docs/home/agentcontrol?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)

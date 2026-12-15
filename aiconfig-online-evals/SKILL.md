@@ -131,5 +131,5 @@ Configure sampling rates in the LaunchDarkly UI:
 
 ## References
 
-- [Online Evaluations Documentation](https://docs.launchdarkly.com/home/ai-configs/online-evaluations)
+- [Online Evaluations Documentation](https://launchdarkly.com/docs/home/agentcontrol/online-evaluations?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=aiconfigs_skills)
 - [Node.js judge-evaluation example](https://github.com/launchdarkly/js-core/tree/main/packages/sdk/server-ai/examples/judge-evaluation)
